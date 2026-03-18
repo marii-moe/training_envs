@@ -268,12 +268,12 @@ def load_environment(
 
     rubric = vf.Rubric(funcs=[accuracy], weights=[1.0], parser=parser)
 
-    print("""Loaded MedConceptsQA environment with the following configuration:""", file=sys.stderr)
-    print(f"  - Vocab: {vocab.value}", file=sys.stderr)
-    print(f"  - Difficulty: {difficulty}", file=sys.stderr)
-    print(f"  - Answer Format: {answer_format}", file=sys.stderr)
-    print(f"  - Few-Shot Examples: {num_few_shot}", file=sys.stderr)
-    print(f"  - Length of dataset: {len(mapped)}", file=sys.stderr)
+    print("""Loaded MedConceptsQA environment with the following configuration:""")
+    print(f"  - Vocab: {vocab.value}")
+    print(f"  - Difficulty: {difficulty}")
+    print(f"  - Answer Format: {answer_format}")
+    print(f"  - Few-Shot Examples: {num_few_shot}")
+    print(f"  - Length of dataset: {len(mapped)}")
 
     return vf.SingleTurnEnv(
         dataset=mapped,
